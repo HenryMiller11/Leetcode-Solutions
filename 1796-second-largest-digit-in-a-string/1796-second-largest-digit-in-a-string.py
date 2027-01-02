@@ -9,5 +9,4 @@ class Solution:
 
         if len(res) > 1:
             return res[1]
-        else:
-            return -1
+        return -1
